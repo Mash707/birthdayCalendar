@@ -2,7 +2,7 @@
 
 import "./spiral.css";
 
-export default function Spiral() {
+export default function CssBattle1() {
   return (
     <div className="container">
       <div className="core"></div>

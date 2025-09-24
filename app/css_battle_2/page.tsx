@@ -2,7 +2,7 @@
 
 import "./waves.css";
 
-export default function () {
+export default function Cssbattle2() {
   return (
     <div>
       <div id="p">
