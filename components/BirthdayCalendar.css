@@ -1,0 +1,74 @@
+.birthday-calendar {
+  padding: 2rem;
+  font-family: sans-serif;
+}
+
+.calendar-grid {
+  background-color: white;
+  padding: 30px 80px;
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 16px;
+  margin-bottom: 2rem;
+}
+
+.day-card {
+  border: 1px solid black;
+  min-height: 150px;
+  display: grid;
+  grid-template-rows: auto 1fr;
+}
+
+.day-card .day-name {
+  background: purple;
+  color: white;
+  font-size: 0.75rem;
+  text-align: right;
+  padding: 10px;
+  font-weight: bold;
+}
+
+.day-empty {
+  background: #f0f0f0;
+}
+
+.person-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(20px, 1fr));
+  gap: 0;
+}
+
+.person-square {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  font-size: 0.6rem;
+  font-weight: bold;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+}
+
+.input-row {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+}
+
+.input-row textarea {
+  background-color: white;
+  color: black;
+  width: 50%;
+  height: 120px;
+  font-size: 0.9rem;
+  padding: 0.5rem;
+}
+
+.input-row select {
+  background-color: white;
+  color: black;
+  width: 100px;
+  padding: 0.5rem;
+  font-size: 0.9rem;
+  height: 40px;
+}
